@@ -5,7 +5,7 @@ The actual code to keep Windows "awake" is fairly simple. All it is doing is sen
 
 Download latest
 
-`<script type="text/javascript">
+<script type="text/javascript">
     $(document).ready(function () {
         GetLatestReleaseInfo();
     });
@@ -24,7 +24,8 @@ Download latest
             $(".release-info").fadeIn("slow");
         });
     }
-</script>`
+</script>
+
 #Windows Forms
 
 #Invoke
